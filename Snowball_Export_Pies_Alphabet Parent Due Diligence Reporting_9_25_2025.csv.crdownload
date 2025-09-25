@@ -1,0 +1,9 @@
+Parent,PieAsset,IsAsset,IsUnallocated,IsLocked,Allocation
+"","Cash",false,false,false,"0.0000"
+"","Funds",false,false,false,"0.0000"
+"","Other",false,false,false,"0.0000"
+"Cash","EUR.EUR.CURRENCY",true,false,false,"0.0000"
+"Cash","USD.USD.CURRENCY",true,false,false,"0.0000"
+"Cash","USD.USD.CURRENCY",true,false,false,"0.0000"
+"Funds","GG3S.EUR.XETRA",true,false,false,"0.0000"
+"Other","ALPHABET.USD.CUSTOM_HOLDING",true,false,false,"0.0000"
